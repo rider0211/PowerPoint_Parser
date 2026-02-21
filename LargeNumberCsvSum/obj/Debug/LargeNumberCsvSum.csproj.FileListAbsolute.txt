@@ -1,0 +1,20 @@
+C:\Users\Administrator\source\repos\LargeNumberCsvSum\LargeNumberCsvSum\bin\Debug\LargeNumberCsvSum.exe.config
+C:\Users\Administrator\source\repos\LargeNumberCsvSum\LargeNumberCsvSum\bin\Debug\LargeNumberCsvSum.exe
+C:\Users\Administrator\source\repos\LargeNumberCsvSum\LargeNumberCsvSum\bin\Debug\LargeNumberCsvSum.pdb
+C:\Users\Administrator\source\repos\LargeNumberCsvSum\LargeNumberCsvSum\obj\Debug\LargeNumberCsvSum.csproj.AssemblyReference.cache
+C:\Users\Administrator\source\repos\LargeNumberCsvSum\LargeNumberCsvSum\obj\Debug\LargeNumberCsvSum.Form1.resources
+C:\Users\Administrator\source\repos\LargeNumberCsvSum\LargeNumberCsvSum\obj\Debug\LargeNumberCsvSum.Properties.Resources.resources
+C:\Users\Administrator\source\repos\LargeNumberCsvSum\LargeNumberCsvSum\obj\Debug\LargeNumberCsvSum.csproj.GenerateResource.cache
+C:\Users\Administrator\source\repos\LargeNumberCsvSum\LargeNumberCsvSum\obj\Debug\LargeNumberCsvSum.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\source\repos\LargeNumberCsvSum\LargeNumberCsvSum\obj\Debug\LargeNumberCsvSum.exe
+C:\Users\Administrator\source\repos\LargeNumberCsvSum\LargeNumberCsvSum\obj\Debug\LargeNumberCsvSum.pdb
+D:\projects\ASP\Ameritech Data Solution\test\LargeNumberCsvSum\LargeNumberCsvSum\bin\Debug\LargeNumberCsvSum.exe.config
+D:\projects\ASP\Ameritech Data Solution\test\LargeNumberCsvSum\LargeNumberCsvSum\bin\Debug\LargeNumberCsvSum.exe
+D:\projects\ASP\Ameritech Data Solution\test\LargeNumberCsvSum\LargeNumberCsvSum\bin\Debug\LargeNumberCsvSum.pdb
+D:\projects\ASP\Ameritech Data Solution\test\LargeNumberCsvSum\LargeNumberCsvSum\obj\Debug\LargeNumberCsvSum.csproj.AssemblyReference.cache
+D:\projects\ASP\Ameritech Data Solution\test\LargeNumberCsvSum\LargeNumberCsvSum\obj\Debug\LargeNumberCsvSum.Form1.resources
+D:\projects\ASP\Ameritech Data Solution\test\LargeNumberCsvSum\LargeNumberCsvSum\obj\Debug\LargeNumberCsvSum.Properties.Resources.resources
+D:\projects\ASP\Ameritech Data Solution\test\LargeNumberCsvSum\LargeNumberCsvSum\obj\Debug\LargeNumberCsvSum.csproj.GenerateResource.cache
+D:\projects\ASP\Ameritech Data Solution\test\LargeNumberCsvSum\LargeNumberCsvSum\obj\Debug\LargeNumberCsvSum.csproj.CoreCompileInputs.cache
+D:\projects\ASP\Ameritech Data Solution\test\LargeNumberCsvSum\LargeNumberCsvSum\obj\Debug\LargeNumberCsvSum.exe
+D:\projects\ASP\Ameritech Data Solution\test\LargeNumberCsvSum\LargeNumberCsvSum\obj\Debug\LargeNumberCsvSum.pdb

@@ -1,0 +1,9 @@
+D:\projects\ASP\Ameritech Data Solution\test\Project\LargeNumberCsvSum\bin\Release\LargeNumberCsvSum.exe.config
+D:\projects\ASP\Ameritech Data Solution\test\Project\LargeNumberCsvSum\bin\Release\LargeNumberCsvSum.exe
+D:\projects\ASP\Ameritech Data Solution\test\Project\LargeNumberCsvSum\bin\Release\LargeNumberCsvSum.pdb
+D:\projects\ASP\Ameritech Data Solution\test\Project\LargeNumberCsvSum\obj\Release\LargeNumberCsvSum.Form1.resources
+D:\projects\ASP\Ameritech Data Solution\test\Project\LargeNumberCsvSum\obj\Release\LargeNumberCsvSum.Properties.Resources.resources
+D:\projects\ASP\Ameritech Data Solution\test\Project\LargeNumberCsvSum\obj\Release\LargeNumberCsvSum.csproj.GenerateResource.cache
+D:\projects\ASP\Ameritech Data Solution\test\Project\LargeNumberCsvSum\obj\Release\LargeNumberCsvSum.csproj.CoreCompileInputs.cache
+D:\projects\ASP\Ameritech Data Solution\test\Project\LargeNumberCsvSum\obj\Release\LargeNumberCsvSum.exe
+D:\projects\ASP\Ameritech Data Solution\test\Project\LargeNumberCsvSum\obj\Release\LargeNumberCsvSum.pdb
